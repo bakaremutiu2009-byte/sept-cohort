@@ -1,0 +1,144 @@
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding:  10px 30px;
+    align-items: center;
+
+}
+
+.body-tag{
+    background-color: rgb(241, 245, 248);
+}
+.logo{
+    margin: 0;
+}
+.x1{
+    background-color: rgb(241, 245, 248);
+}
+.right-nav{
+    display: flex;
+    gap: 20px;
+    font-size: bold;
+    font-weight: bolder;
+}
+
+.left-nav{
+    display: flex;
+    font-weight: bolder;
+    font-size: bolder;
+    
+    gap: 20px;
+
+}
+.left-nav:first-child{
+    background-color: red;
+}
+.ul-1{
+    display: flex;
+    gap: 20px;
+}
+.li{
+    list-style: none;
+}
+.login-btn{
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+    font-weight: bolder;
+
+}
+.login-btn:hover{
+    color: rgb(146, 146, 231);
+}
+.demo-btn{
+    background-color: transparent;
+    border: 1px solid red;
+    font-weight: bold;
+    color: red;
+    border-radius: 10px;
+    padding: 10px 10px;
+    cursor: pointer;
+
+}
+.demo-btn:hover{
+    background-color: red;
+    cursor: pointer;
+    color:#fff;
+}
+.signup-btn{
+    background-color: blue;
+    border: 1px solid blue;
+    color:white;
+    border-radius: 10px;
+    padding: 10px 10px;
+    font-size: bold;
+
+}
+.signup-btn:hover{
+    cursor: pointer;
+    background-color: white;
+    color: blue;
+    font-weight: bold;
+}
+.homeway{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url(Photo by <a href="https://unsplash.com/@jessicalfadel?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Jessica Fadel</a> on <a href="https://unsplash.com/photos/pink-lilac-blossoms-reaching-towards-the-sunlight--EhZP_qj3kI?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
+      );
+    
+}
+
+.box1{
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 90px;
+    padding-right: 20x;
+    font-size: bold;
+    
+    
+}
+.button-div{
+   gap: 30px;
+   padding: 15px, 40px;
+   justify-content: center;
+   align-items: center;
+   
+   
+}
+
+.btn-1{
+    background-color: yellow;
+    color: black;
+    border: none;
+    border-radius: 50px;
+    height: 50px;
+    padding: 15px, 4s0px;
+}
+.btn-1:hover{
+    background-color: rgb(57, 57, 223);
+    color: #fff;
+}
+.btn-2{
+    background-color: black;
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    height: 50px;
+}
+.btn-2:hover{
+    background-color: blue;
+    color: #fff;
+}
+.text-5{
+   color: inherit;
+   font-size: 50px;
+   
+}
+
+.text-1{
+    color: gray;
+}
+ 
+
+    
